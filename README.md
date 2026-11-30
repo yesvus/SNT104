@@ -1,12 +1,12 @@
 # SNT104 Çalışma Atlası
 
-SNT104 dersi için hazırlanmış görsel çalışma atlası: Ege uygarlıklarından Yüksek Rönesans'a kadar sanat tarihi ünitelerini ve mitoloji ikonografisini görsellerle özetler.
+SNT104 ara sınavına hazırlık için çalışma notları ve görsel atlas. Ege uygarlıklarından Yüksek Rönesans'a kadar sanat tarihi ünitelerini ve mitoloji ikonografisini görsellerle özetler; aşağıdaki 10 ünite ara sınav konularını kapsar.
 
 **Canlı site:** https://snt104-atlas.pages.dev
 
 ## Üniteler
 
-Ana sayfada 10 ünite kartı bulunur:
+Ana sayfada ara sınav konularına karşılık gelen 10 ünite kartı bulunur:
 
 | Ünite | Sayfa |
 |---|---|
